@@ -29,9 +29,10 @@ maintains its own section below; re-running that group's `update` or
 <!-- maven-ci-standards:badges:setup-checklist:start -->
 ## badges
 
-- `vars.GIST_ID`: set (`2561f0cb8277be7395802851def325bd`).
-- `GIST_SECRET`: **missing**. Needed because the `vulnerabilities` badge reads
-  a computed metric out of a private Gist. Set it yourself:
+- `vars.GIST_ID`: set (`66377c5eeff246b8cab54ceb1455b5b3`, owned by `s4m-dev-bot`).
+- `GIST_SECRET`: set (a PAT of `s4m-dev-bot`, the Gist's owner). Needed because
+  the `vulnerabilities` badge reads a computed metric out of a private Gist. To
+  rotate it:
   ```
   gh secret set GIST_SECRET --repo Security4Media/pgp-keys-map
   ```

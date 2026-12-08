@@ -4,12 +4,12 @@
       "applied_at": "2026-08-10T17:19:02+00:00",
       "enabled": true,
       "files": {
-        "README.md": "sha256:4b81ff34ac5a2a37c314a179423b4e531ff223b91589592b2af7747a125debec"
+        "README.md": "sha256:1dcee52cf27c3823baf999b7afc81dbdfcb12ff05aa63ae5587ce6b05d257cfd"
       },
       "settings": {
         "build_workflow_file": "build-test.yml",
-        "gist_id": "2561f0cb8277be7395802851def325bd",
-        "gist_user": "BadrTad",
+        "gist_id": "66377c5eeff246b8cab54ceb1455b5b3",
+        "gist_user": "s4m-dev-bot",
         "jdk_version": "17",
         "license_file": "LICENSE",
         "license_name": "Apache-2.0",
